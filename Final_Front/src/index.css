@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-display: 'Barlow Condensed', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --color-surface-900: #0f1419;
+  --color-surface-800: #1a222d;
+  --color-surface-700: #243040;
+  --color-surface-600: #2f3d4f;
+  --color-accent-500: #f59e0b;
+  --color-accent-600: #d97706;
+  --color-accent-400: #fbbf24;
+}
+
+body {
+  font-family: var(--font-body);
+  @apply bg-surface-900 text-gray-100 antialiased;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-display);
+}
